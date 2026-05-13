@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "author": "Ojoao Albano e Gabriel Schuler Barros",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-v1",
+      "id": "esp",
+      "top": -5.95,
+      "left": -6.74,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -110.5,
+      "left": 168.2,
+      "attrs": {
+        "temperature": "37",
+        "humidity": "55"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 115.2,
+      "left": 215.8,
+      "attrs": {
+        "color": "red",
+        "label": "Pulso",
+        "key": "P",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -61.2,
+      "left": -44.2,
+      "attrs": {
+        "color": "red",
+        "label": "Alerta"
+      }
+    }
+  ],
+  "connections": [
+    [ "dht1:VCC", "esp:3V3", "red", [] ],
+    [ "dht1:SDA", "esp:15", "green", [] ],
+    [ "dht1:GND", "esp:GND.1", "black", [] ],
+    [ "btn1:1.l", "esp:4", "blue", [] ],
+    [ "btn1:2.l", "esp:GND.2", "black", [] ],
+    [ "led1:A", "esp:2", "green", [] ],
+    [ "led1:C", "esp:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}

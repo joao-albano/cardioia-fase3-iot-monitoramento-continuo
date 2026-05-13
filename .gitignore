@@ -1,0 +1,13 @@
+node_modules/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+.broker.log
+.dashboard.log
+.config.nodes.json
+.config.runtime.json
+.config.runtime.json.backup
+settings.js
+lib/
